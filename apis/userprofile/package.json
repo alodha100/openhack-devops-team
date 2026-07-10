@@ -12,7 +12,7 @@
         "dotenv": "^8.2.0",
         "express": "^4.16.3",
         "express4-tedious": "^0.3.0",
-        "morgan": "^1.9.0",
+        "morgan": "^1.11.0",
         "swagger-ui-express": "^3.0.10",
         "swaggerize-express": "^4.0.5",
         "swagmock": "1.0.0",
